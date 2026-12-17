@@ -222,7 +222,20 @@ class translation_manager
 				$parsed_text = $translation_text;
 				$uid = $bitfield = '';
 				$options = 0;
-				$parse_errors = generate_text_for_storage($parsed_text, $uid, $bitfield, $options, true, true, true, false, false, false, true);
+				$parse_errors = generate_text_for_storage(
+					$parsed_text,
+					$uid,
+					$bitfield,
+					$options,
+					true,
+					true,
+					true,
+					false,
+					false,
+					false,
+					true,
+					'phpbb_consentmanager'
+				);
 
 				if (!empty($parse_errors))
 				{
